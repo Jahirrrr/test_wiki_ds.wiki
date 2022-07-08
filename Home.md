@@ -1,4 +1,4 @@
-## DreamScript [ UNDER DEVELOPMENT ]
+## DreamScript
 Dreamscript is a JavaScript-based programming language that can be used more simply and easily, Designed to make it easier for Developers.
 
 DreamScript comes with an easy-to-understand syntax, minimal code usage, easy-to-catch errors, few bugs, and many of the advantages you find in DreamScript.
