@@ -1,3 +1,3 @@
 ## Authors
 
-- DreamScript Foundation Team && Contributors
+- DreamScript Foundation Team && All Contributors
